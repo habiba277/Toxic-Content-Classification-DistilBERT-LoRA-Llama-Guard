@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.vscode/
+checkpoints/
+database/*.db
+llama_guard/*.env
+llama_guard/llama_guard_results.csv
+.cache/
+models/toxic_distilbert_lora/
+models/*.pkl
