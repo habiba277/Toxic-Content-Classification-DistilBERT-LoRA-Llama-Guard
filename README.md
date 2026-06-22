@@ -1,4 +1,4 @@
-# 🛡️ Toxic Content Classification — Task 4
+# 🛡️ Toxic Content Classification — DistilBERT, LoRA & Llama Guard
 
 NLP Training | Neurova AI
 
@@ -7,7 +7,7 @@ NLP Training | Neurova AI
 ## 📁 Project Structure
 
 ```
-task_4/
+task/
 │   ├── data/
 │   │   └── NLP_Neurova_toxic_content_classification.xlsx
 │   ├── preprocessing.py       # Data loading, cleaning, label encoding, train/test split
